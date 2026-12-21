@@ -16,7 +16,3 @@ services:
     labels:
       - "warden.managed=true"
       - "warden.repo=my-cs-project"
-  my-rogue-app2:
-    image: nginx:alpine
-    ports:
-      - "8089:80"
